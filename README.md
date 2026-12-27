@@ -61,8 +61,8 @@ CineVocab 是影视英语学习闭环中的重要一环：
 本项目采用现代前端技术栈，无需复杂的后端配置：
 
 ```bash
-# 安装依赖
-npm install
+# 使用 .nvmrc 指定的 Node.js 24 并安装锁定的依赖
+npm ci
 
 # 启动开发服务器
 npm run dev
@@ -72,7 +72,7 @@ npm run build
 ```
 
 ### 部署
-项目支持通过 GitHub Actions 自动构建并部署至静态服务器（如通过 rsync/SSH 部署至个人 VPS）。
+GitHub Actions 验证构建。Cloudflare Pages 连接本仓库的 `main`，运行 `npm run build`，并将 `dist/` 发布到 `cinevocab.ipangbo.cn`。
 
 ---
 
